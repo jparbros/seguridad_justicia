@@ -1,15 +1,15 @@
 source 'https://rubygems.org'
 
-gem 'rails', '3.2.13'
+gem 'rails', '8.1.3'
 
 gem 'pg'
 gem 'bootstrap-sass', github: 'thomas-mcdonald/bootstrap-sass'
 gem 'jquery-rails'
-gem 'comfortable_mexican_sofa','1.8.1'
+gem 'comfortable_mexican_sofa','2.0.19'
 gem 'devise'
 gem 'haml-rails'
 gem 'carrierwave'
-gem 'fog','1.3.1'
+gem 'fog','2.3.0'
 gem 'mini_magick'
 gem 'detect_browser_os'
 gem "rails-settings-cached", "0.2.4"
@@ -21,8 +21,8 @@ gem 'dalli'
 gem 'ruby-prof'
 
 group :assets do
-  gem 'sass-rails',   '~> 3.2.3'
-  gem 'coffee-rails', '~> 3.2.1'
+  gem 'sass-rails',   '~> 6.0.0'
+  gem 'coffee-rails', '~> 5.0.0'
   gem 'uglifier', '>= 1.0.3'
 end
 
